@@ -4,3 +4,6 @@ Student Name: Prabhakar Reddy
 
 This project demonstrates Git initialization,
 file tracking, branching and merging.
+
+Feature Update:
+Added additional project description in feature-update branch.
