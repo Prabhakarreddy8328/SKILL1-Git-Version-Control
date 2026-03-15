@@ -1,0 +1,6 @@
+SKILL-1 Git Version Control Lab
+
+Student Name: Prabhakar Reddy
+
+This project demonstrates Git initialization,
+file tracking, branching and merging.
